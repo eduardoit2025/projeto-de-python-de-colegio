@@ -6,4 +6,8 @@ Este trabalho foi feito em **Python** e também com **sql de banco de dados** pa
 
 `
 import pandas as pd
+
+def banco_de_dados():
+
+def tabela_de_colegios():
 `
