@@ -38,5 +38,5 @@ tabelaDeColegios()
 
 este é o link do código de python para você dar uma olhada ou querer mexer nele dar alguma mudança ou outras coisas que você queira fazer
 
-[NOME DO LINK DO PYTHON:] https://colab.research.google.com/drive/12duBlGcX7L4bjhA4hl1xcr9St_cKemPH?usp=sharing
+**NOME DO LINK DO PYTHON:** https://colab.research.google.com/drive/12duBlGcX7L4bjhA4hl1xcr9St_cKemPH?usp=sharing
 
