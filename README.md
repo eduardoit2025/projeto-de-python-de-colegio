@@ -32,9 +32,9 @@ tabelaDeColegios()
 ## Este são os importa que eu usei no Python
 
 1. o pandas eu usei para dar uma planilha de alunos e media deles
-2. matplot criei um gráfico de 
-3. SQL
-4. math
+2. matplot criei um gráfico de alunos e a porcentagem deles
+3. SQL - banco de dados para gerenciar um salvar os dados nele
+4. math usei para dar um valor mais simples
 
 este é o link do código de python para você dar uma olhada ou querer mexer nele dar alguma mudança ou outras coisas que você queira fazer
 
