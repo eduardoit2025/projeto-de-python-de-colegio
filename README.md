@@ -29,7 +29,7 @@ banco_de_dados()
 tabelaDeColegios()
 ```
 
-## Este são os importa que eu usei no Python
+## Este são os importes que eu usei no Python
 
 1. o pandas eu usei para dar uma planilha de alunos e media deles
 2. matplot criei um gráfico de alunos e a porcentagem deles
