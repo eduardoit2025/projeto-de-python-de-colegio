@@ -29,4 +29,8 @@ banco_de_dados()
 tabelaDeColegios()
 ```
 
-Este código é básico de python usando os importes de pandas para dar uma planilha do aluno(a). 
+Este código é básico de python usando os importes de pandas para dar uma planilha do aluno(a) e notas. E o import matplotlib é um gráfico de aluno se ele foi bem ou mal dos estudos e o import sqlite3 é um banco de dados
+
+este é o link do código de python para você dar uma olhada ou querer mexer nele dar alguma mudança ou outras coisas que você queira fazer
+
+[NOME DO LINK DO PYTHON: ] (https://colab.research.google.com/drive/12duBlGcX7L4bjhA4hl1xcr9St_cKemPH)
