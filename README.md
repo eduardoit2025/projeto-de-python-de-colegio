@@ -1,3 +1,3 @@
 # **Trabalho de colégio**
 ### Projeto de ***Python*** com ***SQLite*** (banco de dados)
-este trabalho é usado para passar nota dos alunos e a médias para ver os alunos (a) si passaram de ano ou reprovarem
+Este trabalho foi feito em **Python** e também com **sql de banco de dados** para salvar o registro do aluno(a) é usado para passar nota dos alunos e a médias para ver os alunos(a) si passaram de ano ou reprovarem
