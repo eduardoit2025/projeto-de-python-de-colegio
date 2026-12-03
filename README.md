@@ -4,7 +4,8 @@ Este trabalho foi feito em **Python** e também com **sql de banco de dados** pa
 
 ### está é uma pequena a mostra do meu trabalho
 
-```import pandas as pd
+```
+import pandas as pd
 
 def banco_de_dados():
 
