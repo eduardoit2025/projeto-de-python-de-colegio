@@ -1,3 +1,1 @@
-# Trabalho de colégio
-#### Projeto de python com banco de dados
-gg
+# Trabalho de colégio #### Projeto de python com banco de dados
