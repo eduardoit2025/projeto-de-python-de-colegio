@@ -5,7 +5,9 @@ Este trabalho foi feito em **Python** e também com **sql de banco de dados** pa
 ### está é uma pequena a mostra do meu trabalho
 
 ```
+import sqlite3
 import pandas as pd
+import matplotlib.pyplot as plt
 
 def banco_de_dados():
 
@@ -26,3 +28,5 @@ print(f"Sua média é {math.floor(medias)}")
 banco_de_dados()
 tabelaDeColegios()
 ```
+
+Este código é básico de python usando os importes de pandas para dar uma planilha do aluno(a). 
