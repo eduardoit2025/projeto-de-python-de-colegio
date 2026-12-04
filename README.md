@@ -9,6 +9,7 @@ este é o link do código de Python para você dar uma olhada ou querer mexer ne
 
 ## está é uma pequena a mostra do meu trabalho
 ```
+# ======= COLOCANDO UMA BIBLIOTECAS ========== #
 import sqlite3
 import math
 import matplotlib.pyplot as plt
@@ -25,12 +26,13 @@ def tabela_de_colegios():
   plt.show()
 
 # ================ registro =================== #
+email = str(input('qual é seu gmail: '))
 nomeCompleto = str(input('Seu nome completo: '))
 turma = str(input('Qual é a sua turma: '))
-nota1 = float(input('Digite 1º nota: '))
-nota2 = float(input('Digite 2º nota: '))
-nota3 = float(input('Digite 3º nota: '))
-medias = (nota1 + nota2 + nota3) / 3
+trimestre_1 = float(input('Digite 1º trimestre: '))
+trimestre_2 = float(input('Digite 2º trimestre: '))
+trimestre_3 = float(input('Digite 3º trimestre: '))
+medias = (trimestre_1 + trimestre_2 + trimestre_3) / 3
 if medias >= 6:
   print('Você passo de ano')
 else:
