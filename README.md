@@ -14,32 +14,9 @@ import math
 import matplotlib.pyplot as plt
 import pandas as pd
 
-
-def banco_de_dados():
-  colegio = sqlite3.connect('colegio.db')
-
-  cursor = colegio.cursor()
-
-  with open("bancoDeDados.sql", "r", encoding='utf-8') as arquivo:
-    codigo_sql = arquivo.read()
-
-  cursor.executescript(codigo_sql)
-
-  cursor.execute(
-    "INSERT INTO alunos (nomeCompleto, turma) VALUES (?, ?, ?, ?, ?, ?)",
-    (nomeCompleto, turma, nota1, nota2, nota3, medias)
-  )
-
-  cursor.execute("SELECT * FROM alunos")
-  for aluno in cursor.fetchall():
-    print(aluno)
-
-  colegio.commit()
-
-  colegio.close()
-
+# ============= funcao de tabela ============== #
 def tabela_de_colegios():
-  tabela = pd.DataFrame({"NOME": [nomeCompleto], "TURMA": [turma], "NOTA": [[nota1, nota2, nota3]], "MÉDIA": [math.floor(medias)]})
+  tabela = pd.DataFrame({"NOME": [nomeCompleto], "TURMA": [turma], "NOTA": [[nota1, nota2, nota3]], "MÉDIA": [medias]})
   print(tabela)
 
   plt.bar(tabela["NOME"], tabela["MÉDIA"], color='lightblue')
@@ -47,6 +24,7 @@ def tabela_de_colegios():
   plt.ylabel("Nota")
   plt.show()
 
+# ================ registro =================== #
 nomeCompleto = str(input('Seu nome completo: '))
 turma = str(input('Qual é a sua turma: '))
 nota1 = float(input('Digite 1º nota: '))
@@ -57,10 +35,38 @@ if medias >= 6:
   print('Você passo de ano')
 else:
   print('Você reprovou de ano')
-print(f"Sua média é {math.floor(medias)}")
+print(f"Sua média é {medias:.1f}\n")
 
-banco_de_dados()
-tabelaDeColegios()
+
+# ================= Banco de dados ============= #
+colegio = sqlite3.connect('colegio.db')
+
+login = colegio.cursor()
+
+with open("bancoDeDados.sql", "r", encoding='utf-8') as arquivo:
+  codigo_sql = arquivo.read()
+
+login.executescript(codigo_sql)
+
+login.execute(
+  "INSERT INTO aluno (email, nomeCompleto, turma) VALUES (?, ?, ?);",
+  (email, nomeCompleto, turma)
+)
+
+login.execute(
+  "INSERT INTO media (id_alunos, trimestre1, trimestre2, trimestre3, medias) VALUES (?, ?, ?, ?, ?);",
+  (id_alunos, trimestre_1, trimestre_2, trimestre_3, medias)
+)
+
+login.execute("SELECT * FROM aluno;")
+for aluno in login.fetchall():
+  print(aluno)
+
+colegio.commit()
+
+colegio.close()
+
+tabela_de_colegios()
 ```
 
 ## Este são os importes que eu usei no Python
