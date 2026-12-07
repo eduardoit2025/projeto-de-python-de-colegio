@@ -5,7 +5,7 @@ Este trabalho foi feito em **Python** e também com **sql de banco de dados** pa
 ## Este é o link do Python
 este é o link do código de Python para você dar uma olhada ou querer mexer nele dar alguma mudança ou outras coisas que você queira fazer si você quiser o código esta em baixo só copiar
 
-**NOME DO LINK DO PYTHON:** https://colab.research.google.com/drive/12duBlGcX7L4bjhA4hl1xcr9St_cKemPH?usp=sharing
+**NOME DO LINK DO PYTHON:** https://colab.research.google.com/drive/1GC2hR6sz9-QF5ef_tGgRsgDRRYuRjiYB?usp=sharing
 
 ## está é uma pequena a mostra do meu trabalho
 ```
